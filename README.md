@@ -1,22 +1,31 @@
 # Panda VPN 🐼
 
-برنامه‌ی اندروید **Panda VPN** — اتصال امن و سریع با دو روش:
+برنامه‌ی **Panda VPN** برای اندروید و ویندوز — اتصال امن و سریع:
 
-- **فایرفاکس** — با حساب فایرفاکس شما (۵۰ گیگ رایگان در ماه)
-- **URnetwork** — با حساب فوری، بدون ایمیل و رمز (روزی ۳۰ گیگ رایگان)
+- **فایرفاکس** — با حساب فایرفاکس شما (۵۰ گیگ رایگان در ماه)؛ روی اندروید و ویندوز
+- **URnetwork** — با حساب فوری، بدون ایمیل و رمز (روزی ۳۰ گیگ رایگان)؛ فعلاً فقط اندروید
 
 ## دانلود
 
 آخرین نسخه را از بخش **[Releases](../../releases)** همین صفحه دانلود کنید:
 
+### اندروید 📱
 - برای بیشتر گوشی‌ها: فایل **arm64-v8a**
 - اگر مطمئن نیستید گوشی‌تان کدام است: فایل **universal** روی همه‌ی گوشی‌ها کار می‌کند
 
-## نصب
-
 فایل APK را دانلود و نصب کنید. نسخه‌های جدید روی نسخه‌ی قبلی نصب می‌شوند و حساب و تنظیمات شما می‌ماند.
+
+### ویندوز 💻
+- فایل **PandaVPN-…-Windows-x64.zip** را دانلود کنید، از حالت فشرده خارجش کنید و **panda-vpn.exe** را اجرا کنید. نصب لازم نیست؛ حساب و تنظیمات در پوشه‌ی `user-data` کنار خود برنامه می‌ماند، پس برای به‌روزرسانی کافی است نسخه‌ی جدید را روی همان پوشه باز کنید.
+- چون برنامه امضای دیجیتال ندارد، ویندوز ممکن است هشدار آبی **SmartScreen** نشان دهد: روی **More info** بزنید و بعد **Run anyway** را انتخاب کنید.
+- بار اولی که وصل می‌شوید، برنامه یک سرویس کوچک روی ویندوز نصب می‌کند تا همه‌ی برنامه‌های کامپیوتر از VPN رد شوند؛ ویندوز اجازه‌ی مدیر (Administrator) می‌خواهد، روی **Yes** بزنید. این کار فقط یک بار انجام می‌شود.
+- در نسخه‌ی ویندوز با ایمیل و رمز عبور حساب فایرفاکس وارد شوید؛ اگر حساب ندارید، اول در مرورگر کامپیوتر بسازید.
 
 ---
 
-Panda VPN for Android. Download the latest APK from the Releases page:
-**arm64-v8a** for most phones, **universal** if unsure.
+Panda VPN for Android and Windows. Download from the Releases page:
+Android **arm64-v8a** for most phones, **universal** if unsure.
+Windows: unzip **PandaVPN-…-Windows-x64.zip** and run **panda-vpn.exe**
+(portable, no installer). If SmartScreen warns, choose
+**More info → Run anyway**. The first connect asks for administrator
+permission once to install the TUN service.
